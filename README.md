@@ -55,9 +55,9 @@ docker-compose up -d
 
 ## 技术栈
 
-**后端**: Node.js + Express + TypeScript + PostgreSQL + MongoDB + Redis  
-**前端**: React 18 + TypeScript + Vite  
-**MCP**: @modelcontextprotocol/sdk  
+**后端**: Node.js + Express + TypeScript + PostgreSQL + MongoDB + Redis
+**前端**: React 18 + TypeScript + Vite
+**MCP**: @modelcontextprotocol/sdk
 **加密**: Web Crypto API + AES-256-GCM
 
 ## 文档
@@ -72,12 +72,12 @@ docker-compose up -d
 
 ## 开发路线图
 
-- [x] OCP 协议设计
-- [x] 加密架构设计
-- [x] MVP 后端 API
-- [x] MVP 前端界面
-- [x] MCP 服务器实现
-- [x] 9 种数据源连接器
+- [X] OCP 协议设计
+- [X] 加密架构设计
+- [X] MVP 后端 API
+- [X] MVP 前端界面
+- [X] MCP 服务器实现
+- [X] 9 种数据源连接器
 - [ ] 语义搜索功能
 - [ ] 移动端应用
 - [ ] 企业版功能
@@ -92,9 +92,9 @@ MIT License
 
 ## 联系方式
 
-- 官网：https://openme.ai
-- GitHub：https://github.com/yourusername/OpenMe
-- Email：contact@openme.ai
+- 官网：https://openme.com.cn
+- GitHub：https://github.com/Shadan-AI/OpenMe
+- Email：contact@openme.com.cn
 
 ---
 
