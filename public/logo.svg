@@ -1,0 +1,31 @@
+<svg width="120" height="40" viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg">
+  <!-- Open 文字 -->
+  <text x="0" y="28" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#2563eb">
+    Open
+  </text>
+  
+  <!-- M 字母 - Google 五彩配色 -->
+  <g transform="translate(68, 8)">
+    <!-- M 的左边竖线 - Google 蓝色 -->
+    <rect x="0" y="0" width="3" height="24" fill="#4285f4"/>
+    
+    <!-- M 的左斜线 - Google 红色 -->
+    <polygon points="3,0 12,12 15,9 6,0" fill="#ea4335"/>
+    
+    <!-- M 的右斜线 - Google 黄色 -->
+    <polygon points="15,9 24,0 27,0 18,12" fill="#fbbc04"/>
+    
+    <!-- M 的右边竖线 - Google 绿色 -->
+    <rect x="24" y="0" width="3" height="24" fill="#34a853"/>
+    
+    <!-- 连接点装饰 - 体现连接概念 -->
+    <circle cx="13.5" cy="10" r="1.5" fill="#ea4335" opacity="0.8"/>
+    <circle cx="4.5" cy="6" r="1" fill="#4285f4" opacity="0.6"/>
+    <circle cx="22.5" cy="6" r="1" fill="#34a853" opacity="0.6"/>
+  </g>
+  
+  <!-- e 文字 -->
+  <text x="100" y="28" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#2563eb">
+    e
+  </text>
+</svg>
